@@ -1,0 +1,7 @@
+NOVA OS roadmap
+1. Choose and document the x86_64 boot protocol.
+2. Install/configure a dedicated x86_64-elf cross-compiler.
+3. Add a bootloader and produce a minimal bootable image.
+4. Test in QEMU without touching the host Windows installation.
+5. Add serial logging, GDT/IDT, memory management and interrupts.
+6. Add drivers, storage, processes and a graphical interface.
